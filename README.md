@@ -50,8 +50,6 @@ Google Mobile Ads では、広告配信、広告効果測定、不正防止な�
 - Google プライバシーポリシー: https://policies.google.com/privacy
 - Google による広告でのデータ利用: https://policies.google.com/technologies/ads
 
-本アプリの初期バージョンではリワード広告を導入していません。
-
 ## アプリ内課金について
 
 本アプリでは、非消耗型のアプリ内課金により、全問題の利用、広告非表示、詳しい解説、選択肢ごとの解説、苦手問題モードなどの機能を提供する場合があります。
